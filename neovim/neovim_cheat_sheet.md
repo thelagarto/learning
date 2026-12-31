@@ -1,4 +1,4 @@
-RAW VERSION
+# RAW VERSION
 
 Ejemplos:
 
@@ -19,7 +19,6 @@ qa...q         # → grabar una macro, @a para repetirla 100 veces
 #telescope:
 
 <leader>ff    # telescope usa rip grep
-
 
 ```
 
