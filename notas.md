@@ -12,9 +12,8 @@ git status
 # ADD to git -All
 
 git add -A
-
-
-
+git commit -m "bash iw commands"
+git push
 
 
 
