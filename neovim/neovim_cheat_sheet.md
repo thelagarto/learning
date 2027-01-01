@@ -1,10 +1,13 @@
-# RAW VERSION
+# Notas Neovim
 
-Ejemplos:
+## Ejemplos iniciales:
 
-```bash
-# Revisar un fichero de configuración en una máquina remota
+
+ Revisar un fichero de configuración en una máquina remota
+
+```
 ssh target@10.10.14.5 -t 'nvim /etc/shadow'
+```
 
 ciw            # → cambiar la palabra bajo el cursor
 
@@ -20,26 +23,24 @@ qa...q         # → grabar una macro, @a para repetirla 100 veces
 
 <leader>ff    # telescope usa rip grep
 
-```
 
-### Que tiene dentro
 
-LSP nativo :
+# Que tiene dentro
+
+### LSP nativo :
 Analizaa codigo, autocompleta, hace diagnotistico de erorres
-
 api
 terminal
-###   LUA
-La configuracion permite:
 
+###   LUA
+
+La configuracion permite:
 ide con autocompletado
 high ligting
 visor hexadecimal
 etc
 
-
-
-### Instalacion de Neovim 
+## Instalacion de Neovim 
 
 ```
 sudo apt install neovim
