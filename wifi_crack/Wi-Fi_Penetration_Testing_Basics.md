@@ -1,14 +1,15 @@
-Wi-Fi Penetration Testing Basics
+# Wi-Fi Penetration Testing Basics
 
 
-Links:
+Links utiles:
 
-https://github.com/morrownr/USB-WiFi
+    https://github.com/morrownr/USB-WiFi
 
-https://www.amazon.com/alfa-awus036nh-802-11g-wireless-long-range/dp/b003yifhjy
+    https://www.amazon.com/alfa-awus036nh-802-11g-wireless-long-range/dp/b003yifhjy
 
 
-# Aircrack
+# cli programs
+
 ## Install Aircrack
 
 ```bash
@@ -32,22 +33,25 @@ ldconfig
 
 
 
-# Wavemon
+## Wavemon
 `sudo wavemon`
 
-# nmtui
+## nmtui: network manager terminal user interface
 
-network manager terminal user interface
-`nmtui`
-en activate a connection, muestra las redes
+```
+nmtui
+# en activate a connection, muestra las redes
+```
 
-# iw dev
+## iw dev
 
-sudo iw dev wlp0s20f3 scan | grep SSID:
+```
+sudo iw dev wlp0s20f3 scan | grep SSID
+```
 
 
 
-# Kismet
+## Kismet
 
 
 
@@ -65,8 +69,9 @@ sudo apt install freerdp3-x11 -y
 # xfreerdp /u:usuario /v:192.168.1.50 /dynamic-resolution  # ajusta resolución al redimensionar
 ```
 
+# Commands 
 
-# airmonitor, airmon-ng, iw, nmcli
+## airmonitor, airmon-ng, iw, nmcli
 
 ### airmon_check.sh
 
@@ -89,10 +94,10 @@ echo "[+] Para iniciar airmon en un canal especifico <sudo airmon-ng start wlan0
 echo "[+] Detener modo monitor con <sudo airmon-ng stop wlan0mon>"
 ```
 
-
 ### iw_commands.sh
 
 ```bash
+
 clear 
 
 iw list
