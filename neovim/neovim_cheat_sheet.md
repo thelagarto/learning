@@ -1,3 +1,5 @@
+`# linea 300`
+
 # Notas Neovim
 
 ## Ejemplos iniciales:
@@ -150,10 +152,10 @@ ejecuta estos dos comandos en nvim
 ```
 
 ```
-borramos los archivos de .git
+# borramos los archivos de .git
 sudo rm -r ~/.config/nvim/.git
 
-asi tiene que quedar:
+# asi tiene que quedar:
 tree ~/.config/nvim/
 ```
 
@@ -195,6 +197,8 @@ Esto es para verificar que este todo correctamente instalado y funcionando
 ```
 :checkhealth
 ```
+
+# Ejemplos de atajos
 
 ## Modo Normal
 ```
@@ -290,7 +294,7 @@ $     → final de la línea
 
 ## Moverte por pantallas
 
-```css
+```
 Ctrl+d    → bajar media pantalla
 Ctrl+u    → subir media pantalla
 Ctrl+f    → bajar una pantalla completa
@@ -299,7 +303,7 @@ Ctrl+b    → subir una pantalla completa
 
 dejando el cursor donde está
 
-```kotlin
+```
 zz        → centrar la línea actual en pantalla
 zt        → mover la línea actual al tope de la pantalla
 zb        → mover la línea actual al fondo de la pantalla
@@ -307,7 +311,7 @@ zb        → mover la línea actual al fondo de la pantalla
 
 ## Moverte por el fichero
 
-```css
+```
 gg        → ir a la primera línea del fichero
 G         → ir a la última línea del fichero
 {n}G      → ir a la línea número {n}
@@ -316,7 +320,7 @@ G         → ir a la última línea del fichero
 
 Para plantarte en la línea 42 tienes dos opciones:
 
-```bash
+```
 # Ejemplo: ir a la línea 42
 42G
 # o
@@ -327,7 +331,7 @@ Para plantarte en la línea 42 tienes dos opciones:
 
 ## Saltar a coincidencias %
 
-```css
+```
 %     → saltar al paréntesis/corchete/llave que empareja
 ```
 
@@ -344,7 +348,7 @@ N     → coincidencia anterior
 
 En la clase de filosofía modal ya salieron las distintas formas de entrar en Insert. Aquí las tienes todas juntas:
 
-```css
+```
 i     → insertar ANTES del cursor
 a     → insertar DESPUÉS del cursor
 I     → insertar al INICIO de la línea (primer carácter no-blanco)
